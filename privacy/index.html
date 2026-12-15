@@ -1,42 +1,48 @@
 <!doctype html>
 <html lang="en">
 <head>
+<base href="../">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flanker — Privacy Policy</title>
-<meta name="description" content="Flanker does not collect your data. This page describes how the app is built so you can check it.">
-<link rel="canonical" href="https://paidorange00.github.io/flanker-app/privacy/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy — Flanker</title>
+<meta name="description" content="Flanker does not collect your data. This page describes exactly what stays on your device.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=6">
 <style>
-:root{color-scheme:light dark;--ground:#f6f3ee;--ink:#1b1814;--soft:#6a6259;--rule:#dcd5ca;--gold:#8a6a2f}
-@media (prefers-color-scheme:dark){:root{--ground:#0d0b09;--ink:#ece6dc;--soft:#a2988b;--rule:#2a2520;--gold:#c9a45c}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
-main{max-width:660px;margin:0 auto;padding:56px 22px 96px}
-.brand{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-decoration:none}
-h1{font-size:34px;line-height:1.15;margin:18px 0 6px;letter-spacing:-.01em}
-h2{font-size:20px;margin:44px 0 8px;padding-top:22px;border-top:1px solid var(--rule)}
-p,ul{margin:0 0 16px}
-ul{padding-left:22px}
-li{margin-bottom:6px}
-a{color:var(--gold)}
-h1+p{color:var(--soft)}
-h1+p strong{font-weight:400}
+html,body{background:var(--paper);color:var(--ink)}
+.doc{width:min(720px,100% - var(--pad)*2);margin:0 auto;padding:clamp(110px,14vw,170px) 0 110px}
+.doc .back{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:#77716a;display:inline-block;padding:12px 0;margin-bottom:30px}
+.doc h1{font-family:var(--serif);font-weight:300;font-size:clamp(40px,6vw,72px);letter-spacing:-.03em;line-height:1.02;margin-bottom:26px}
+.doc h2{font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.6vw,32px);letter-spacing:-.015em;margin:54px 0 14px;padding-top:26px;border-top:1px solid var(--rule)}
+.doc p,.doc li{font-size:17.5px;line-height:1.62;color:#33302c}
+.doc p{margin-bottom:16px}
+.doc ul{list-style:none;border-top:1px solid var(--rule);margin:8px 0 20px}
+.doc li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.chrome{mix-blend-mode:normal;color:var(--ink)}
 </style>
 </head>
 <body>
-<main>
-<a class="brand" href="../">Flanker</a>
-<h1>Privacy Policy</h1>
+<header class="chrome"><a class="wordmark" href="index.html#app">Flanker</a><nav><a href="index.html#app">The app</a></nav></header>
+<main class="doc">
+<a class="back" href="index.html#app">← Flanker</a>
+<h1>Flanker — Privacy Policy</h1>
 <p><strong>Last updated 15 December 2026</strong></p>
 <p>Flanker does not collect your data. That is not a positioning statement; it is a description of how the app is built, and this document exists so you can check it.</p>
 <h2>What we collect</h2>
 <p>Nothing. There is no account, no sign-in, no analytics SDK, no advertising identifier, no crash reporter, and no server of ours that Flanker sends your information to. We do not have a server.</p>
 <h2>What stays on your device</h2>
 <p>Everything you create:</p>
-<ul><li>The bottles on your shelf, their sizes, prices paid, and your private notes</li><li>Your wear log</li><li>Any fragrance you add yourself</li><li>Photos you take or choose for identification</li></ul>
+<ul>
+<li>The bottles on your shelf, their sizes, prices paid, and your private notes
+<li>Your wear log
+<li>Any fragrance you add yourself
+<li>Photos you take or choose for identification
+</ul>
 <p>All of it is stored locally on your iPhone. If you delete the app, it is gone — we hold no copy and cannot restore it.</p>
 <h2>Photo identification</h2>
-<p>When you identify a bottle from a photo, the image is read <strong>on your device</strong> using Apple's Vision framework. The photo is never uploaded. It is not stored by Flanker after the identification finishes. If you accept one of the candidates, a downscaled copy of that photo is saved with the bottle on your shelf so you see your own bottle rather than a stock image; it stays on your device with the rest of your collection, and it goes when you remove the bottle.</p>
+<p>When you identify a bottle from a photo, the image is read <strong>on your device</strong> using Apple&#x27;s Vision framework. The photo is never uploaded. It is not stored by Flanker after the identification finishes. If you accept one of the candidates, a downscaled copy of that photo is saved with the bottle on your shelf so you see your own bottle rather than a stock image; it stays on your device with the rest of your collection, and it goes when you remove the bottle.</p>
 <h2>Purchases</h2>
 <p>This version of Flanker is free. There is nothing to buy in it, and it shows no advertising.</p>
 <h2>Fragrance data in the app</h2>
@@ -47,7 +53,7 @@ h1+p strong{font-weight:400}
 <h2>Changes</h2>
 <p>If this policy ever changes, the date at the top changes with it. Because the app collects nothing, any change would be to clarify wording rather than to widen what we take.</p>
 <h2>Contact</h2>
-<p>Questions, or a takedown request for an image: <a href="mailto:bottledmoon1@gmail.com">bottledmoon1@gmail.com</a></p>
+<p>Questions, or a takedown request for an image: <strong><a href="mailto:bottledmoon1@gmail.com">bottledmoon1@gmail.com</a></strong></p>
 </main>
 </body>
 </html>

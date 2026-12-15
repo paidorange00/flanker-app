@@ -1,0 +1,2423 @@
+[
+ {
+  "slug": "mfk-baccarat-rouge-540",
+  "name": "Baccarat Rouge 540",
+  "brand": "Maison Francis Kurkdjian",
+  "year": 2015,
+  "price": 325,
+  "size": 70,
+  "conc": "EDP",
+  "perfumer": "Francis Kurkdjian",
+  "top": [
+   "saffron",
+   "jasmine"
+  ],
+  "heart": [
+   "amberwood",
+   "ambergris"
+  ],
+  "base": [
+   "fir resin",
+   "cedar"
+  ],
+  "accords": [
+   {
+    "name": "amber",
+    "strength": 0.9
+   },
+   {
+    "name": "sweet",
+    "strength": 0.7
+   },
+   {
+    "name": "woody",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "The scent of the 2020s: crystalline saffron-amber that everyone recognizes.",
+  "dupes": 11,
+  "ok": true,
+  "noteKeys": {
+   "saffron": "saffron",
+   "jasmine": "jasmine",
+   "amberwood": "amberwood",
+   "ambergris": "ambergris",
+   "cedar": "cedar"
+  }
+ },
+ {
+  "slug": "armaf-club-de-nuit-intense-man",
+  "name": "Club de Nuit Intense Man",
+  "brand": "Armaf",
+  "year": 2015,
+  "price": 35,
+  "size": 105,
+  "conc": "EDT",
+  "perfumer": "unknown",
+  "top": [
+   "apple",
+   "bergamot",
+   "blackcurrant",
+   "pineapple",
+   "lemon"
+  ],
+  "heart": [
+   "rose",
+   "birch",
+   "jasmine"
+  ],
+  "base": [
+   "musk",
+   "ambergris",
+   "patchouli",
+   "vanilla"
+  ],
+  "accords": [
+   {
+    "name": "fruity",
+    "strength": 0.85
+   },
+   {
+    "name": "smoky",
+    "strength": 0.75
+   },
+   {
+    "name": "woody",
+    "strength": 0.65
+   },
+   {
+    "name": "fresh",
+    "strength": 0.55
+   }
+  ],
+  "blurb": "The clone that built an empire — smoky pineapple with birch bite. Still the reference budget flex.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "apple": "apple",
+   "bergamot": "bergamot",
+   "blackcurrant": "blackcurrant",
+   "pineapple": "pineapple",
+   "lemon": "lemon",
+   "rose": "rose",
+   "birch": "birch",
+   "jasmine": "jasmine",
+   "musk": "musk",
+   "ambergris": "ambergris",
+   "patchouli": "patchouli",
+   "vanilla": "vanilla"
+  }
+ },
+ {
+  "slug": "dior-sauvage-edt",
+  "name": "Sauvage Eau de Toilette",
+  "brand": "Dior",
+  "year": 2015,
+  "price": 175,
+  "size": 100,
+  "conc": "EDT",
+  "perfumer": "François Demachy",
+  "top": [
+   "bergamot",
+   "pepper"
+  ],
+  "heart": [
+   "sichuan pepper",
+   "lavender",
+   "geranium",
+   "elemi"
+  ],
+  "base": [
+   "ambroxan",
+   "cedar",
+   "labdanum"
+  ],
+  "accords": [
+   {
+    "name": "fresh spicy",
+    "strength": 0.9
+   },
+   {
+    "name": "amber",
+    "strength": 0.6
+   },
+   {
+    "name": "citrus",
+    "strength": 0.55
+   },
+   {
+    "name": "aromatic",
+    "strength": 0.5
+   },
+   {
+    "name": "musky",
+    "strength": 0.35
+   }
+  ],
+  "blurb": "The blue juggernaut: peppery bergamot slammed onto radiant ambroxan. Loud, clean, and instantly recognizable anywhere on earth.",
+  "dupes": 5,
+  "ok": true,
+  "noteKeys": {
+   "bergamot": "bergamot",
+   "pepper": "pepper",
+   "sichuan pepper": "sichuan-pepper",
+   "lavender": "lavender",
+   "geranium": "geranium",
+   "elemi": "elemi",
+   "ambroxan": "ambroxan",
+   "cedar": "cedar",
+   "labdanum": "labdanum"
+  }
+ },
+ {
+  "slug": "lattafa-khamrah",
+  "name": "Khamrah (خمرة)",
+  "brand": "Lattafa",
+  "year": 2022,
+  "price": 50,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "unknown",
+  "top": [
+   "cinnamon",
+   "nutmeg",
+   "bergamot"
+  ],
+  "heart": [
+   "dates",
+   "praline",
+   "tuberose",
+   "mahonial"
+  ],
+  "base": [
+   "vanilla",
+   "tonka bean",
+   "amberwood",
+   "myrrh",
+   "benzoin",
+   "akigalawood"
+  ],
+  "accords": [
+   {
+    "name": "gourmand",
+    "strength": 0.95
+   },
+   {
+    "name": "boozy",
+    "strength": 0.8
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.8
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.75
+   },
+   {
+    "name": "amber",
+    "strength": 0.6
+   }
+  ],
+  "blurb": "The TikTok-famous boozy date-and-cinnamon gourmand that put Lattafa on every shelf. Dense, sweet, and built for cold nights.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "cinnamon": "cinnamon",
+   "nutmeg": "nutmeg",
+   "bergamot": "bergamot",
+   "praline": "praline",
+   "tuberose": "tuberose",
+   "vanilla": "vanilla",
+   "tonka bean": "tonka-bean",
+   "amberwood": "amberwood",
+   "myrrh": "myrrh",
+   "benzoin": "benzoin",
+   "akigalawood": "akigalawood"
+  }
+ },
+ {
+  "slug": "lattafa-yara",
+  "name": "Yara (يارا)",
+  "brand": "Lattafa",
+  "year": 2020,
+  "price": 45,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "unknown",
+  "top": [
+   "orchid",
+   "heliotrope",
+   "tangerine"
+  ],
+  "heart": [
+   "gourmand accord",
+   "tropical fruits"
+  ],
+  "base": [
+   "vanilla",
+   "musk",
+   "sandalwood"
+  ],
+  "accords": [
+   {
+    "name": "sweet",
+    "strength": 0.9
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.8
+   },
+   {
+    "name": "fruity",
+    "strength": 0.7
+   },
+   {
+    "name": "powdery",
+    "strength": 0.6
+   }
+  ],
+  "blurb": "The pink bottle that conquered TikTok — creamy tropical vanilla with a powdery heliotrope hug. Soft, cozy, everywhere.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "orchid": "orchid",
+   "heliotrope": "heliotrope",
+   "tangerine": "tangerine",
+   "vanilla": "vanilla",
+   "musk": "musk",
+   "sandalwood": "sandalwood"
+  }
+ },
+ {
+  "slug": "versace-eros-edt",
+  "name": "Eros Eau de Toilette",
+  "brand": "Versace",
+  "year": 2012,
+  "price": 98,
+  "size": 100,
+  "conc": "EDT",
+  "perfumer": "Aurélien Guichard",
+  "top": [
+   "mint",
+   "green apple",
+   "lemon"
+  ],
+  "heart": [
+   "tonka bean",
+   "ambroxan",
+   "geranium"
+  ],
+  "base": [
+   "vanilla",
+   "vetiver",
+   "oakmoss",
+   "cedar"
+  ],
+  "accords": [
+   {
+    "name": "sweet",
+    "strength": 0.9
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.8
+   },
+   {
+    "name": "fresh",
+    "strength": 0.7
+   },
+   {
+    "name": "mint",
+    "strength": 0.55
+   },
+   {
+    "name": "woody",
+    "strength": 0.45
+   }
+  ],
+  "blurb": "The blue bottle that launched a thousand compliments — icy mint and apple crashing into a huge tonka-vanilla wave.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "mint": "mint",
+   "green apple": "green-apple",
+   "lemon": "lemon",
+   "tonka bean": "tonka-bean",
+   "ambroxan": "ambroxan",
+   "geranium": "geranium",
+   "vanilla": "vanilla",
+   "vetiver": "vetiver",
+   "oakmoss": "oakmoss",
+   "cedar": "cedar"
+  }
+ },
+ {
+  "slug": "parfums-de-marly-layton",
+  "name": "Layton",
+  "brand": "Parfums de Marly",
+  "year": 2016,
+  "price": 400,
+  "size": 125,
+  "conc": "EDP",
+  "perfumer": "Hamid Merati-Kashani",
+  "top": [
+   "apple",
+   "bergamot",
+   "cardamom"
+  ],
+  "heart": [
+   "lavender",
+   "violet",
+   "geranium"
+  ],
+  "base": [
+   "patchouli",
+   "vanilla",
+   "guaiac wood",
+   "praline"
+  ],
+  "accords": [
+   {
+    "name": "sweet",
+    "strength": 0.8
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.7
+   },
+   {
+    "name": "aromatic",
+    "strength": 0.65
+   },
+   {
+    "name": "fruity",
+    "strength": 0.55
+   },
+   {
+    "name": "woody",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "The people's champion of niche masculines: crisp apple and lavender gliding into creamy vanilla-praline woods. Compliments on tap, year after year.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "apple": "apple",
+   "bergamot": "bergamot",
+   "cardamom": "cardamom",
+   "lavender": "lavender",
+   "violet": "violet",
+   "geranium": "geranium",
+   "patchouli": "patchouli",
+   "vanilla": "vanilla",
+   "guaiac wood": "guaiac-wood",
+   "praline": "praline"
+  }
+ },
+ {
+  "slug": "lattafa-asad",
+  "name": "Asad (أسد)",
+  "brand": "Lattafa",
+  "year": 2022,
+  "price": 45,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "unknown",
+  "top": [
+   "black pepper",
+   "tobacco",
+   "pineapple"
+  ],
+  "heart": [
+   "patchouli",
+   "coffee",
+   "iris"
+  ],
+  "base": [
+   "vanilla",
+   "amber",
+   "dry wood",
+   "benzoin",
+   "labdanum"
+  ],
+  "accords": [
+   {
+    "name": "amber",
+    "strength": 0.85
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.8
+   },
+   {
+    "name": "tobacco",
+    "strength": 0.65
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.6
+   }
+  ],
+  "blurb": "Lattafa's lion: peppery tobacco over a dense amber-vanilla base. Loud, warm, and a nightlife staple.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "black pepper": "black-pepper",
+   "tobacco": "tobacco",
+   "pineapple": "pineapple",
+   "patchouli": "patchouli",
+   "coffee": "coffee",
+   "iris": "iris",
+   "vanilla": "vanilla",
+   "amber": "amber",
+   "benzoin": "benzoin",
+   "labdanum": "labdanum"
+  }
+ },
+ {
+  "slug": "chanel-bleu-de-chanel-edp",
+  "name": "Bleu de Chanel Eau de Parfum",
+  "brand": "Chanel",
+  "year": 2014,
+  "price": 173,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "Jacques Polge",
+  "top": [
+   "grapefruit",
+   "lemon",
+   "mint",
+   "bergamot"
+  ],
+  "heart": [
+   "ginger",
+   "nutmeg",
+   "jasmine",
+   "melon"
+  ],
+  "base": [
+   "incense",
+   "amber",
+   "cedar",
+   "sandalwood",
+   "patchouli"
+  ],
+  "accords": [
+   {
+    "name": "woody",
+    "strength": 0.85
+   },
+   {
+    "name": "amber",
+    "strength": 0.65
+   },
+   {
+    "name": "citrus",
+    "strength": 0.65
+   },
+   {
+    "name": "aromatic",
+    "strength": 0.6
+   },
+   {
+    "name": "fresh",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "The people's champion — Bleu's citrus freshness deepened with amber and sandalwood. The safest great choice in men's perfumery.",
+  "dupes": 3,
+  "ok": true,
+  "noteKeys": {
+   "grapefruit": "grapefruit",
+   "lemon": "lemon",
+   "mint": "mint",
+   "bergamot": "bergamot",
+   "ginger": "ginger",
+   "nutmeg": "nutmeg",
+   "jasmine": "jasmine",
+   "melon": "melon",
+   "incense": "incense",
+   "amber": "amber",
+   "cedar": "cedar",
+   "sandalwood": "sandalwood",
+   "patchouli": "patchouli"
+  }
+ },
+ {
+  "slug": "ysl-black-opium-edp",
+  "name": "Black Opium",
+  "brand": "Yves Saint Laurent",
+  "year": 2014,
+  "price": 145,
+  "size": 90,
+  "conc": "EDP",
+  "perfumer": "Nathalie Lorson, Marie Salamagne, Olivier Cresp, Honorine Blanc",
+  "top": [
+   "pink pepper",
+   "orange blossom",
+   "pear"
+  ],
+  "heart": [
+   "coffee",
+   "jasmine"
+  ],
+  "base": [
+   "vanilla",
+   "patchouli",
+   "cedar"
+  ],
+  "accords": [
+   {
+    "name": "coffee",
+    "strength": 0.9
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.9
+   },
+   {
+    "name": "sweet",
+    "strength": 0.85
+   },
+   {
+    "name": "white floral",
+    "strength": 0.5
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.4
+   }
+  ],
+  "blurb": "The espresso-shot femme fatale: black coffee jolts through white florals before melting into addictive night-out vanilla.",
+  "dupes": 3,
+  "ok": true,
+  "noteKeys": {
+   "pink pepper": "pink-pepper",
+   "orange blossom": "orange-blossom",
+   "pear": "pear",
+   "coffee": "coffee",
+   "jasmine": "jasmine",
+   "vanilla": "vanilla",
+   "patchouli": "patchouli",
+   "cedar": "cedar"
+  }
+ },
+ {
+  "slug": "chanel-coco-mademoiselle-edp",
+  "name": "Coco Mademoiselle Eau de Parfum",
+  "brand": "Chanel",
+  "year": 2001,
+  "price": 185,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "Jacques Polge",
+  "top": [
+   "orange",
+   "bergamot",
+   "mandarin"
+  ],
+  "heart": [
+   "rose",
+   "jasmine",
+   "ylang-ylang",
+   "mimosa"
+  ],
+  "base": [
+   "patchouli",
+   "vetiver",
+   "vanilla",
+   "white musk",
+   "tonka bean"
+  ],
+  "accords": [
+   {
+    "name": "floral",
+    "strength": 0.8
+   },
+   {
+    "name": "citrus",
+    "strength": 0.7
+   },
+   {
+    "name": "sweet",
+    "strength": 0.55
+   },
+   {
+    "name": "rose",
+    "strength": 0.55
+   },
+   {
+    "name": "musky",
+    "strength": 0.45
+   }
+  ],
+  "blurb": "Sparkling orange over rose-jasmine and clean patchouli — the modern chypre that made an entire generation smell impeccable.",
+  "dupes": 2,
+  "ok": true,
+  "noteKeys": {
+   "orange": "orange",
+   "bergamot": "bergamot",
+   "mandarin": "mandarin",
+   "rose": "rose",
+   "jasmine": "jasmine",
+   "ylang-ylang": "ylang-ylang",
+   "patchouli": "patchouli",
+   "vetiver": "vetiver",
+   "vanilla": "vanilla",
+   "white musk": "white-musk",
+   "tonka bean": "tonka-bean"
+  }
+ },
+ {
+  "slug": "rabanne-1-million-edt",
+  "name": "1 Million",
+  "brand": "Rabanne",
+  "year": 2008,
+  "price": 99,
+  "size": 100,
+  "conc": "EDT",
+  "perfumer": "Christophe Raynaud, Olivier Pescheux, Michel Girard",
+  "top": [
+   "grapefruit",
+   "blood mandarin",
+   "mint"
+  ],
+  "heart": [
+   "cinnamon",
+   "rose"
+  ],
+  "base": [
+   "leather",
+   "amber",
+   "patchouli",
+   "white woods"
+  ],
+  "accords": [
+   {
+    "name": "sweet",
+    "strength": 0.8
+   },
+   {
+    "name": "spicy",
+    "strength": 0.7
+   },
+   {
+    "name": "amber",
+    "strength": 0.7
+   },
+   {
+    "name": "leather",
+    "strength": 0.65
+   },
+   {
+    "name": "fresh",
+    "strength": 0.45
+   }
+  ],
+  "blurb": "The gold bar that minted a genre: flashy grapefruit and cinnamon over blond leather — brash, magnetic, and instantly recognizable.",
+  "dupes": 2,
+  "ok": true,
+  "noteKeys": {
+   "grapefruit": "grapefruit",
+   "mint": "mint",
+   "cinnamon": "cinnamon",
+   "rose": "rose",
+   "leather": "leather",
+   "amber": "amber",
+   "patchouli": "patchouli",
+   "white woods": "white-woods"
+  }
+ },
+ {
+  "slug": "xerjoff-erba-pura",
+  "name": "Erba Pura",
+  "brand": "Xerjoff",
+  "year": 2019,
+  "price": 237,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "unknown",
+  "top": [
+   "lemon",
+   "calabrian bergamot",
+   "sicilian orange"
+  ],
+  "heart": [
+   "mediterranean fruit"
+  ],
+  "base": [
+   "amber",
+   "madagascar vanilla beans",
+   "white musk"
+  ],
+  "accords": [
+   {
+    "name": "fruity",
+    "strength": 0.95
+   },
+   {
+    "name": "sweet",
+    "strength": 0.85
+   },
+   {
+    "name": "citrus",
+    "strength": 0.7
+   },
+   {
+    "name": "musky",
+    "strength": 0.6
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.55
+   }
+  ],
+  "blurb": "A fruit basket detonated over musky vanilla: outrageous orange-candy sillage that lingers for days. The scent trail people follow through malls.",
+  "dupes": 4,
+  "ok": true,
+  "noteKeys": {
+   "lemon": "lemon",
+   "calabrian bergamot": "calabrian-bergamot",
+   "amber": "amber",
+   "white musk": "white-musk"
+  }
+ },
+ {
+  "slug": "nishane-hacivat",
+  "name": "Hacivat",
+  "brand": "Nishane",
+  "year": 2017,
+  "price": 395,
+  "size": 100,
+  "conc": "Extrait",
+  "perfumer": "Jorge Lee",
+  "top": [
+   "bergamot",
+   "pineapple",
+   "grapefruit"
+  ],
+  "heart": [
+   "jasmine",
+   "patchouli",
+   "cedarwood"
+  ],
+  "base": [
+   "clearwood",
+   "oakmoss",
+   "dry timberwood"
+  ],
+  "accords": [
+   {
+    "name": "fruity",
+    "strength": 0.85
+   },
+   {
+    "name": "woody",
+    "strength": 0.8
+   },
+   {
+    "name": "citrus",
+    "strength": 0.7
+   },
+   {
+    "name": "mossy",
+    "strength": 0.6
+   },
+   {
+    "name": "fresh",
+    "strength": 0.6
+   }
+  ],
+  "blurb": "Aventus's overachieving cousin: brighter pineapple, mossier drydown, extrait strength. The Turkish chypre that outgrew the comparison.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "bergamot": "bergamot",
+   "pineapple": "pineapple",
+   "grapefruit": "grapefruit",
+   "jasmine": "jasmine",
+   "patchouli": "patchouli",
+   "cedarwood": "cedarwood",
+   "oakmoss": "oakmoss"
+  }
+ },
+ {
+  "slug": "parfums-de-marly-althair",
+  "name": "Althaïr",
+  "brand": "Parfums de Marly",
+  "year": 2023,
+  "price": 400,
+  "size": 125,
+  "conc": "EDP",
+  "perfumer": "Hamid Merati-Kashani",
+  "top": [
+   "bergamot",
+   "mandarin",
+   "elemi"
+  ],
+  "heart": [
+   "orange blossom",
+   "cinnamon",
+   "cardamom"
+  ],
+  "base": [
+   "bourbon vanilla",
+   "guaiac wood",
+   "praline"
+  ],
+  "accords": [
+   {
+    "name": "vanilla",
+    "strength": 0.95
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.7
+   },
+   {
+    "name": "sweet",
+    "strength": 0.65
+   },
+   {
+    "name": "woody",
+    "strength": 0.5
+   },
+   {
+    "name": "amber",
+    "strength": 0.45
+   }
+  ],
+  "blurb": "PdM's vanilla flagship: boozy bourbon vanilla spiced with cinnamon and lifted by orange blossom. The post-Layton hype train, fully earned.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "bergamot": "bergamot",
+   "mandarin": "mandarin",
+   "elemi": "elemi",
+   "orange blossom": "orange-blossom",
+   "cinnamon": "cinnamon",
+   "cardamom": "cardamom",
+   "bourbon vanilla": "bourbon-vanilla",
+   "guaiac wood": "guaiac-wood",
+   "praline": "praline"
+  }
+ },
+ {
+  "slug": "byredo-gypsy-water",
+  "name": "Gypsy Water",
+  "brand": "Byredo",
+  "year": 2008,
+  "price": 235,
+  "size": 50,
+  "conc": "EDP",
+  "perfumer": "Jérôme Epinette",
+  "top": [
+   "bergamot",
+   "juniper berries",
+   "lemon",
+   "pepper"
+  ],
+  "heart": [
+   "incense",
+   "orris",
+   "pine needle"
+  ],
+  "base": [
+   "amber",
+   "sandalwood",
+   "vanilla"
+  ],
+  "accords": [
+   {
+    "name": "woody",
+    "strength": 0.8
+   },
+   {
+    "name": "fresh",
+    "strength": 0.65
+   },
+   {
+    "name": "incense",
+    "strength": 0.55
+   },
+   {
+    "name": "citrus",
+    "strength": 0.55
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "Campfire lite: lemony juniper, a pine forest floor, vanilla warmth in the embers. The wanderlust scent that became a quiet-luxury handshake.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "bergamot": "bergamot",
+   "juniper berries": "juniper-berries",
+   "lemon": "lemon",
+   "pepper": "pepper",
+   "incense": "incense",
+   "orris": "orris",
+   "amber": "amber",
+   "sandalwood": "sandalwood",
+   "vanilla": "vanilla"
+  }
+ },
+ {
+  "slug": "ysl-libre-edp",
+  "name": "Libre",
+  "brand": "Yves Saint Laurent",
+  "year": 2019,
+  "price": 145,
+  "size": 90,
+  "conc": "EDP",
+  "perfumer": "Anne Flipo, Carlos Benaïm",
+  "top": [
+   "mandarin",
+   "blackcurrant",
+   "petitgrain",
+   "lavender"
+  ],
+  "heart": [
+   "orange blossom",
+   "jasmine"
+  ],
+  "base": [
+   "musk",
+   "vanilla",
+   "cedar",
+   "ambergris"
+  ],
+  "accords": [
+   {
+    "name": "white floral",
+    "strength": 0.85
+   },
+   {
+    "name": "lavender",
+    "strength": 0.75
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.65
+   },
+   {
+    "name": "musky",
+    "strength": 0.55
+   },
+   {
+    "name": "citrus",
+    "strength": 0.4
+   }
+  ],
+  "blurb": "French lavender crossed with Moroccan orange blossom — a statement floral that swaggers where most florals whisper.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "mandarin": "mandarin",
+   "blackcurrant": "blackcurrant",
+   "petitgrain": "petitgrain",
+   "lavender": "lavender",
+   "orange blossom": "orange-blossom",
+   "jasmine": "jasmine",
+   "musk": "musk",
+   "vanilla": "vanilla",
+   "cedar": "cedar",
+   "ambergris": "ambergris"
+  }
+ },
+ {
+  "slug": "carolina-herrera-good-girl-edp",
+  "name": "Good Girl",
+  "brand": "Carolina Herrera",
+  "year": 2016,
+  "price": 135,
+  "size": 80,
+  "conc": "EDP",
+  "perfumer": "Louise Turner",
+  "top": [
+   "almond",
+   "coffee",
+   "bergamot"
+  ],
+  "heart": [
+   "tuberose",
+   "jasmine sambac",
+   "orange blossom"
+  ],
+  "base": [
+   "tonka bean",
+   "cacao",
+   "vanilla",
+   "sandalwood"
+  ],
+  "accords": [
+   {
+    "name": "white floral",
+    "strength": 0.85
+   },
+   {
+    "name": "sweet",
+    "strength": 0.8
+   },
+   {
+    "name": "gourmand",
+    "strength": 0.65
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.6
+   },
+   {
+    "name": "amber",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "The stiletto that launched a thousand vanities — luminous tuberose over roasted tonka and cocoa, angelic up top, wicked underneath.",
+  "dupes": 4,
+  "ok": true,
+  "noteKeys": {
+   "almond": "almond",
+   "coffee": "coffee",
+   "bergamot": "bergamot",
+   "tuberose": "tuberose",
+   "jasmine sambac": "jasmine-sambac",
+   "orange blossom": "orange-blossom",
+   "tonka bean": "tonka-bean",
+   "cacao": "cacao",
+   "vanilla": "vanilla",
+   "sandalwood": "sandalwood"
+  }
+ },
+ {
+  "slug": "mfk-grand-soir",
+  "name": "Grand Soir",
+  "brand": "Maison Francis Kurkdjian",
+  "year": 2016,
+  "price": 275,
+  "size": 70,
+  "conc": "EDP",
+  "perfumer": "Francis Kurkdjian",
+  "top": [
+   "spanish labdanum",
+   "orange"
+  ],
+  "heart": [
+   "lavender",
+   "siam benzoin"
+  ],
+  "base": [
+   "amber",
+   "vanilla",
+   "tonka bean",
+   "musk",
+   "cedar"
+  ],
+  "accords": [
+   {
+    "name": "amber",
+    "strength": 0.95
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.75
+   },
+   {
+    "name": "balsamic",
+    "strength": 0.7
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.5
+   },
+   {
+    "name": "sweet",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "Paris at golden hour in a bottle: resinous benzoin and tonka whipped into the smoothest amber in modern perfumery. Evening wear that never shouts.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "orange": "orange",
+   "lavender": "lavender",
+   "amber": "amber",
+   "vanilla": "vanilla",
+   "tonka bean": "tonka-bean",
+   "musk": "musk",
+   "cedar": "cedar"
+  }
+ },
+ {
+  "slug": "kilian-love-dont-be-shy",
+  "name": "Love, Don't Be Shy",
+  "brand": "Kilian Paris",
+  "year": 2007,
+  "price": 305,
+  "size": 50,
+  "conc": "EDP",
+  "perfumer": "Calice Becker",
+  "top": [
+   "neroli"
+  ],
+  "heart": [
+   "rose",
+   "honeysuckle"
+  ],
+  "base": [
+   "marshmallow",
+   "cistus labdanum"
+  ],
+  "accords": [
+   {
+    "name": "sweet",
+    "strength": 0.95
+   },
+   {
+    "name": "white floral",
+    "strength": 0.7
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.65
+   },
+   {
+    "name": "powdery",
+    "strength": 0.5
+   },
+   {
+    "name": "musky",
+    "strength": 0.45
+   }
+  ],
+  "blurb": "Marshmallow dipped in orange blossom — sugar with a French accent. The scent Rihanna made famous and every sweet gourmand since has chased.",
+  "dupes": 2,
+  "ok": true,
+  "noteKeys": {
+   "neroli": "neroli",
+   "rose": "rose",
+   "honeysuckle": "honeysuckle",
+   "marshmallow": "marshmallow"
+  }
+ },
+ {
+  "slug": "louis-vuitton-ombre-nomade",
+  "name": "Ombre Nomade",
+  "brand": "Louis Vuitton",
+  "year": 2018,
+  "price": 455,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "Jacques Cavallier Belletrud",
+  "top": [
+   "raspberry",
+   "saffron"
+  ],
+  "heart": [
+   "rose",
+   "incense",
+   "geranium"
+  ],
+  "base": [
+   "assam oud",
+   "benzoin",
+   "birch",
+   "amberwood"
+  ],
+  "accords": [
+   {
+    "name": "oud",
+    "strength": 0.95
+   },
+   {
+    "name": "smoky",
+    "strength": 0.75
+   },
+   {
+    "name": "amber",
+    "strength": 0.65
+   },
+   {
+    "name": "fruity",
+    "strength": 0.5
+   },
+   {
+    "name": "rose",
+    "strength": 0.4
+   }
+  ],
+  "blurb": "Desert dusk in a trunk-shaped bottle: smoldering oud, raspberry glow, incense smoke. The western oud benchmark every clone house chases.",
+  "dupes": 3,
+  "ok": true,
+  "noteKeys": {
+   "raspberry": "raspberry",
+   "saffron": "saffron",
+   "rose": "rose",
+   "incense": "incense",
+   "geranium": "geranium",
+   "benzoin": "benzoin",
+   "birch": "birch",
+   "amberwood": "amberwood"
+  }
+ },
+ {
+  "slug": "parfums-de-marly-herod",
+  "name": "Herod",
+  "brand": "Parfums de Marly",
+  "year": 2012,
+  "price": 400,
+  "size": 125,
+  "conc": "EDP",
+  "perfumer": "Olivier Pescheux",
+  "top": [
+   "cinnamon",
+   "pepper"
+  ],
+  "heart": [
+   "tobacco leaf",
+   "incense",
+   "cistus",
+   "osmanthus"
+  ],
+  "base": [
+   "vanilla",
+   "musk",
+   "cedarwood"
+  ],
+  "accords": [
+   {
+    "name": "tobacco",
+    "strength": 0.9
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.8
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.7
+   },
+   {
+    "name": "sweet",
+    "strength": 0.6
+   },
+   {
+    "name": "woody",
+    "strength": 0.45
+   }
+  ],
+  "blurb": "Pipe tobacco and vanilla by a fireplace, with cinnamon crackling on top. The cold-weather cannon in every PdM collection.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "cinnamon": "cinnamon",
+   "pepper": "pepper",
+   "tobacco leaf": "tobacco-leaf",
+   "incense": "incense",
+   "osmanthus": "osmanthus",
+   "vanilla": "vanilla",
+   "musk": "musk",
+   "cedarwood": "cedarwood"
+  }
+ },
+ {
+  "slug": "kayali-yum-pistachio-gelato-33",
+  "name": "Yum Pistachio Gelato | 33",
+  "brand": "Kayali",
+  "year": 2023,
+  "price": 128,
+  "size": 100,
+  "conc": "EDP Intense",
+  "perfumer": "Gabriela Chelariu",
+  "top": [
+   "pistachio gelato",
+   "hazelnut",
+   "italian bergamot",
+   "sweet rum",
+   "cardamom"
+  ],
+  "heart": [
+   "white peach",
+   "muguet",
+   "jasmine",
+   "raspberry",
+   "white peony",
+   "green pear",
+   "geranium"
+  ],
+  "base": [
+   "whipped cream",
+   "marshmallow",
+   "cotton candy",
+   "turkish delight",
+   "cocoa",
+   "cedarwood",
+   "sandalwood",
+   "tonka"
+  ],
+  "accords": [
+   {
+    "name": "nutty",
+    "strength": 0.9
+   },
+   {
+    "name": "sweet",
+    "strength": 0.9
+   },
+   {
+    "name": "creamy",
+    "strength": 0.8
+   },
+   {
+    "name": "boozy",
+    "strength": 0.45
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "Pistachio gelato standing in a cloud of marshmallow: nutty, milky, meme-famous. The TikTok gourmand that actually delivers.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "hazelnut": "hazelnut",
+   "italian bergamot": "italian-bergamot",
+   "cardamom": "cardamom",
+   "muguet": "muguet",
+   "jasmine": "jasmine",
+   "raspberry": "raspberry",
+   "geranium": "geranium",
+   "marshmallow": "marshmallow",
+   "cocoa": "cocoa",
+   "cedarwood": "cedarwood",
+   "sandalwood": "sandalwood",
+   "tonka": "tonka"
+  }
+ },
+ {
+  "slug": "jean-paul-gaultier-le-male-edt",
+  "name": "Le Male",
+  "brand": "Jean Paul Gaultier",
+  "year": 1995,
+  "price": 115,
+  "size": 125,
+  "conc": "EDT",
+  "perfumer": "Francis Kurkdjian",
+  "top": [
+   "mint",
+   "lavender",
+   "cardamom",
+   "bergamot"
+  ],
+  "heart": [
+   "cinnamon",
+   "orange blossom",
+   "caraway"
+  ],
+  "base": [
+   "vanilla",
+   "tonka bean",
+   "sandalwood",
+   "amber"
+  ],
+  "accords": [
+   {
+    "name": "lavender",
+    "strength": 0.85
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.8
+   },
+   {
+    "name": "sweet",
+    "strength": 0.7
+   },
+   {
+    "name": "aromatic",
+    "strength": 0.6
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "The sailor-torso icon: barbershop lavender and mint softened by a vanilla so charming it has flirted its way through three decades.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "mint": "mint",
+   "lavender": "lavender",
+   "cardamom": "cardamom",
+   "bergamot": "bergamot",
+   "cinnamon": "cinnamon",
+   "orange blossom": "orange-blossom",
+   "caraway": "caraway",
+   "vanilla": "vanilla",
+   "tonka bean": "tonka-bean",
+   "sandalwood": "sandalwood",
+   "amber": "amber"
+  }
+ },
+ {
+  "slug": "parfums-de-marly-pegasus",
+  "name": "Pegasus",
+  "brand": "Parfums de Marly",
+  "year": 2011,
+  "price": 400,
+  "size": 125,
+  "conc": "EDP",
+  "perfumer": "unknown",
+  "top": [
+   "anise",
+   "bergamot",
+   "almond"
+  ],
+  "heart": [
+   "cypress",
+   "violet leaves",
+   "orange blossom"
+  ],
+  "base": [
+   "ambroxan",
+   "vanilla",
+   "sandalwood"
+  ],
+  "accords": [
+   {
+    "name": "almond",
+    "strength": 0.9
+   },
+   {
+    "name": "powdery",
+    "strength": 0.7
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.65
+   },
+   {
+    "name": "sweet",
+    "strength": 0.6
+   },
+   {
+    "name": "woody",
+    "strength": 0.4
+   }
+  ],
+  "blurb": "Marzipan in a tuxedo: bitter almond and heliotrope smoothed into vanilla sandalwood. The suit-and-tie gourmand that made powdery cool for men.",
+  "dupes": 2,
+  "ok": true,
+  "noteKeys": {
+   "anise": "anise",
+   "bergamot": "bergamot",
+   "almond": "almond",
+   "cypress": "cypress",
+   "orange blossom": "orange-blossom",
+   "ambroxan": "ambroxan",
+   "vanilla": "vanilla",
+   "sandalwood": "sandalwood"
+  }
+ },
+ {
+  "slug": "tom-ford-bitter-peach",
+  "name": "Bitter Peach",
+  "brand": "Tom Ford",
+  "year": 2020,
+  "price": 405,
+  "size": 50,
+  "conc": "EDP",
+  "perfumer": "undisclosed",
+  "top": [
+   "peach",
+   "blood orange",
+   "cardamom",
+   "heliotrope"
+  ],
+  "heart": [
+   "rum",
+   "cognac",
+   "davana",
+   "jasmine"
+  ],
+  "base": [
+   "vanilla",
+   "Indonesian patchouli leaf",
+   "tonka bean",
+   "sandalwood",
+   "benzoin",
+   "cashmeran",
+   "labdanum",
+   "styrax",
+   "vetiver"
+  ],
+  "accords": [
+   {
+    "name": "fruity",
+    "strength": 0.9
+   },
+   {
+    "name": "sweet",
+    "strength": 0.8
+   },
+   {
+    "name": "boozy",
+    "strength": 0.65
+   },
+   {
+    "name": "creamy",
+    "strength": 0.55
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "A peach that's been drinking: syrupy fruit spiked with rum and davana, collapsing into velvet vanilla. Decadent to the point of parody — which is precisely the appeal.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "peach": "peach",
+   "blood orange": "blood-orange",
+   "cardamom": "cardamom",
+   "heliotrope": "heliotrope",
+   "rum": "rum",
+   "davana": "davana",
+   "jasmine": "jasmine",
+   "vanilla": "vanilla",
+   "tonka bean": "tonka-bean",
+   "sandalwood": "sandalwood",
+   "benzoin": "benzoin",
+   "cashmeran": "cashmeran",
+   "labdanum": "labdanum",
+   "styrax": "styrax",
+   "vetiver": "vetiver"
+  }
+ },
+ {
+  "slug": "chanel-no-5-edp",
+  "name": "N°5 Eau de Parfum",
+  "brand": "Chanel",
+  "year": 1986,
+  "price": 190,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "Jacques Polge",
+  "top": [
+   "aldehydes",
+   "ylang-ylang",
+   "neroli",
+   "bergamot",
+   "peach"
+  ],
+  "heart": [
+   "iris",
+   "jasmine",
+   "rose",
+   "lily-of-the-valley"
+  ],
+  "base": [
+   "sandalwood",
+   "oakmoss",
+   "vanilla",
+   "patchouli",
+   "vetiver"
+  ],
+  "accords": [
+   {
+    "name": "powdery",
+    "strength": 0.85
+   },
+   {
+    "name": "floral",
+    "strength": 0.8
+   },
+   {
+    "name": "white floral",
+    "strength": 0.6
+   },
+   {
+    "name": "woody",
+    "strength": 0.45
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.4
+   }
+  ],
+  "blurb": "Aldehydes like champagne bubbles over rose and jasmine — the most famous perfume ever made, still setting the standard.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "aldehydes": "aldehydes",
+   "ylang-ylang": "ylang-ylang",
+   "neroli": "neroli",
+   "bergamot": "bergamot",
+   "peach": "peach",
+   "iris": "iris",
+   "jasmine": "jasmine",
+   "rose": "rose",
+   "lily-of-the-valley": "lily-of-the-valley",
+   "sandalwood": "sandalwood",
+   "oakmoss": "oakmoss",
+   "vanilla": "vanilla",
+   "patchouli": "patchouli",
+   "vetiver": "vetiver"
+  }
+ },
+ {
+  "slug": "valentino-donna-born-in-roma-edp",
+  "name": "Donna Born in Roma",
+  "brand": "Valentino",
+  "year": 2019,
+  "price": 150,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "Honorine Blanc, Amandine Clerc-Marie",
+  "top": [
+   "blackcurrant",
+   "bergamot"
+  ],
+  "heart": [
+   "jasmine",
+   "jasmine sambac",
+   "jasmine tea"
+  ],
+  "base": [
+   "vanilla",
+   "cashmeran",
+   "guaiac wood"
+  ],
+  "accords": [
+   {
+    "name": "white floral",
+    "strength": 0.8
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.75
+   },
+   {
+    "name": "woody",
+    "strength": 0.55
+   },
+   {
+    "name": "sweet",
+    "strength": 0.55
+   },
+   {
+    "name": "fruity",
+    "strength": 0.4
+   }
+  ],
+  "blurb": "Three jasmines and a slick of bourbon vanilla, edged with modern woods — couture florals with a streetwise attitude.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "blackcurrant": "blackcurrant",
+   "bergamot": "bergamot",
+   "jasmine": "jasmine",
+   "jasmine sambac": "jasmine-sambac",
+   "vanilla": "vanilla",
+   "cashmeran": "cashmeran",
+   "guaiac wood": "guaiac-wood"
+  }
+ },
+ {
+  "slug": "mfk-oud-satin-mood",
+  "name": "Oud Satin Mood",
+  "brand": "Maison Francis Kurkdjian",
+  "year": 2015,
+  "price": 340,
+  "size": 70,
+  "conc": "EDP",
+  "perfumer": "Francis Kurkdjian",
+  "top": [
+   "bulgarian rose",
+   "violet",
+   "strawberry"
+  ],
+  "heart": [
+   "turkish rose"
+  ],
+  "base": [
+   "oud",
+   "vanilla",
+   "amber",
+   "benzoin",
+   "caramel",
+   "cedar"
+  ],
+  "accords": [
+   {
+    "name": "oud",
+    "strength": 0.85
+   },
+   {
+    "name": "rose",
+    "strength": 0.8
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.75
+   },
+   {
+    "name": "amber",
+    "strength": 0.6
+   },
+   {
+    "name": "powdery",
+    "strength": 0.45
+   }
+  ],
+  "blurb": "Velvet in scent form: jammy rose and real oud folded into marshmallow vanilla. The rare oud that reads plush instead of barnyard.",
+  "dupes": 3,
+  "ok": true,
+  "noteKeys": {
+   "bulgarian rose": "bulgarian-rose",
+   "violet": "violet",
+   "strawberry": "strawberry",
+   "turkish rose": "turkish-rose",
+   "oud": "oud",
+   "vanilla": "vanilla",
+   "amber": "amber",
+   "benzoin": "benzoin",
+   "caramel": "caramel",
+   "cedar": "cedar"
+  }
+ },
+ {
+  "slug": "amouage-interlude-man",
+  "name": "Interlude Man",
+  "brand": "Amouage",
+  "year": 2012,
+  "price": 395,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "Pierre Negrin",
+  "top": [
+   "bergamot",
+   "oregano",
+   "pimento berry oil"
+  ],
+  "heart": [
+   "amber",
+   "frankincense",
+   "cistus",
+   "opoponax"
+  ],
+  "base": [
+   "leather",
+   "agarwood smoke",
+   "patchouli",
+   "sandalwood"
+  ],
+  "accords": [
+   {
+    "name": "smoky",
+    "strength": 0.95
+   },
+   {
+    "name": "amber",
+    "strength": 0.8
+   },
+   {
+    "name": "incense",
+    "strength": 0.75
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.6
+   },
+   {
+    "name": "leather",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "Controlled chaos: burnt incense, tar-sweet amber and oregano smoke billowing for twelve hours. The beast-mode Amouage of legend.",
+  "dupes": 3,
+  "ok": true,
+  "noteKeys": {
+   "bergamot": "bergamot",
+   "oregano": "oregano",
+   "amber": "amber",
+   "frankincense": "frankincense",
+   "opoponax": "opoponax",
+   "leather": "leather",
+   "patchouli": "patchouli",
+   "sandalwood": "sandalwood"
+  }
+ },
+ {
+  "slug": "diptyque-philosykos",
+  "name": "Philosykos",
+  "brand": "Diptyque",
+  "year": 2012,
+  "price": 260,
+  "size": 75,
+  "conc": "EDP",
+  "perfumer": "Olivia Giacobetti",
+  "top": [
+   "fig leaf",
+   "fig"
+  ],
+  "heart": [
+   "fig tree"
+  ],
+  "base": [
+   "black pepper"
+  ],
+  "accords": [
+   {
+    "name": "green",
+    "strength": 0.9
+   },
+   {
+    "name": "fruity",
+    "strength": 0.7
+   },
+   {
+    "name": "woody",
+    "strength": 0.65
+   },
+   {
+    "name": "coconut",
+    "strength": 0.5
+   },
+   {
+    "name": "fresh",
+    "strength": 0.6
+   }
+  ],
+  "blurb": "An entire fig tree in one spray: green leaves, milky fruit, sun-warmed bark. The reference fig since 1996 — every other one is a footnote.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "fig leaf": "fig-leaf",
+   "fig": "fig",
+   "black pepper": "black-pepper"
+  }
+ },
+ {
+  "slug": "parfums-de-marly-haltane",
+  "name": "Haltane",
+  "brand": "Parfums de Marly",
+  "year": 2021,
+  "price": 460,
+  "size": 125,
+  "conc": "EDP",
+  "perfumer": "undisclosed",
+  "top": [
+   "bergamot",
+   "pink peppercorn"
+  ],
+  "heart": [
+   "saffron",
+   "praline",
+   "lavender",
+   "clary sage"
+  ],
+  "base": [
+   "oud",
+   "patchouli",
+   "vetiver",
+   "leather"
+  ],
+  "accords": [
+   {
+    "name": "oud",
+    "strength": 0.8
+   },
+   {
+    "name": "sweet",
+    "strength": 0.7
+   },
+   {
+    "name": "leather",
+    "strength": 0.6
+   },
+   {
+    "name": "saffron",
+    "strength": 0.55
+   },
+   {
+    "name": "woody",
+    "strength": 0.55
+   }
+  ],
+  "blurb": "PdM's luxury flagship: polished oud sweetened with praline and buffed to a leather shine. Smells like the inside of a Bentley that happens to be edible.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "bergamot": "bergamot",
+   "saffron": "saffron",
+   "praline": "praline",
+   "lavender": "lavender",
+   "clary sage": "clary-sage",
+   "oud": "oud",
+   "patchouli": "patchouli",
+   "vetiver": "vetiver",
+   "leather": "leather"
+  }
+ },
+ {
+  "slug": "tom-ford-tobacco-vanille",
+  "name": "Tobacco Vanille",
+  "brand": "Tom Ford",
+  "year": 2007,
+  "price": 300,
+  "size": 50,
+  "conc": "EDP",
+  "perfumer": "Olivier Gillotin",
+  "top": [
+   "tobacco leaf",
+   "ginger",
+   "spices"
+  ],
+  "heart": [
+   "vanilla",
+   "cacao",
+   "tonka bean",
+   "tobacco blossom"
+  ],
+  "base": [
+   "dried fruits",
+   "sweet wood sap"
+  ],
+  "accords": [
+   {
+    "name": "tobacco",
+    "strength": 0.9
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.9
+   },
+   {
+    "name": "sweet",
+    "strength": 0.8
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.6
+   },
+   {
+    "name": "gourmand",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "Pipe tobacco steeped in vanilla, cocoa and dried fruit - a leather-armchair scent that defined the modern winter gourmand.",
+  "dupes": 5,
+  "ok": true,
+  "noteKeys": {
+   "tobacco leaf": "tobacco-leaf",
+   "ginger": "ginger",
+   "spices": "spices",
+   "vanilla": "vanilla",
+   "cacao": "cacao",
+   "tonka bean": "tonka-bean",
+   "dried fruits": "dried-fruits"
+  }
+ },
+ {
+  "slug": "gucci-bloom-edp",
+  "name": "Bloom",
+  "brand": "Gucci",
+  "year": 2017,
+  "price": 145,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "Alberto Morillas",
+  "top": [
+   "jasmine bud"
+  ],
+  "heart": [
+   "tuberose"
+  ],
+  "base": [
+   "rangoon creeper"
+  ],
+  "accords": [
+   {
+    "name": "white floral",
+    "strength": 0.95
+   },
+   {
+    "name": "floral",
+    "strength": 0.85
+   },
+   {
+    "name": "powdery",
+    "strength": 0.5
+   },
+   {
+    "name": "green",
+    "strength": 0.4
+   }
+  ],
+  "blurb": "A garden at full tilt - jasmine, creamy tuberose and rare Rangoon creeper in a lush white bouquet with quiet Michele-era romance.",
+  "dupes": 1,
+  "ok": true,
+  "noteKeys": {
+   "tuberose": "tuberose"
+  }
+ },
+ {
+  "slug": "parfums-de-marly-delina-exclusif",
+  "name": "Delina Exclusif",
+  "brand": "Parfums de Marly",
+  "year": 2017,
+  "price": 430,
+  "size": 75,
+  "conc": "Parfum",
+  "perfumer": "Quentin Bisch",
+  "top": [
+   "bergamot",
+   "pear",
+   "lychee"
+  ],
+  "heart": [
+   "damascena rose",
+   "incense"
+  ],
+  "base": [
+   "vanilla",
+   "musk",
+   "moss",
+   "tonka bean"
+  ],
+  "accords": [
+   {
+    "name": "rose",
+    "strength": 0.85
+   },
+   {
+    "name": "fruity",
+    "strength": 0.7
+   },
+   {
+    "name": "sweet",
+    "strength": 0.65
+   },
+   {
+    "name": "amber",
+    "strength": 0.55
+   },
+   {
+    "name": "woody",
+    "strength": 0.4
+   }
+  ],
+  "blurb": "Delina after dark: the same rose dipped in pear nectar and warmed with incense and amber. Denser, richer, built for evenings.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "bergamot": "bergamot",
+   "pear": "pear",
+   "lychee": "lychee",
+   "incense": "incense",
+   "vanilla": "vanilla",
+   "musk": "musk",
+   "moss": "moss",
+   "tonka bean": "tonka-bean"
+  }
+ },
+ {
+  "slug": "tiziana-terenzi-kirke",
+  "name": "Kirke",
+  "brand": "Tiziana Terenzi",
+  "year": 2015,
+  "price": 290,
+  "size": 100,
+  "conc": "Extrait",
+  "perfumer": "Paolo Terenzi",
+  "top": [
+   "passion fruit",
+   "peach",
+   "pear",
+   "raspberry",
+   "blackcurrant",
+   "sand"
+  ],
+  "heart": [
+   "lily of the valley"
+  ],
+  "base": [
+   "musk",
+   "sandalwood",
+   "vanilla",
+   "patchouli",
+   "heliotrope"
+  ],
+  "accords": [
+   {
+    "name": "fruity",
+    "strength": 0.95
+   },
+   {
+    "name": "sweet",
+    "strength": 0.8
+   },
+   {
+    "name": "musky",
+    "strength": 0.6
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.55
+   },
+   {
+    "name": "tropical",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "A sorceress's fruit bowl: passion fruit and peach spelled into creamy musk-vanilla. The extrait whose clones launched a thousand TikToks.",
+  "dupes": 2,
+  "ok": true,
+  "noteKeys": {
+   "peach": "peach",
+   "pear": "pear",
+   "raspberry": "raspberry",
+   "blackcurrant": "blackcurrant",
+   "lily of the valley": "lily-of-the-valley",
+   "musk": "musk",
+   "sandalwood": "sandalwood",
+   "vanilla": "vanilla",
+   "patchouli": "patchouli",
+   "heliotrope": "heliotrope"
+  }
+ },
+ {
+  "slug": "xerjoff-casamorati-italica",
+  "name": "Casamorati Italica",
+  "brand": "Xerjoff",
+  "year": 2021,
+  "price": 260,
+  "size": 100,
+  "conc": "EDP",
+  "perfumer": "undisclosed",
+  "top": [
+   "almond",
+   "milky notes",
+   "saffron"
+  ],
+  "heart": [
+   "toffee",
+   "vanilla"
+  ],
+  "base": [
+   "white musk",
+   "cedarwood",
+   "sandalwood"
+  ],
+  "accords": [
+   {
+    "name": "creamy",
+    "strength": 0.9
+   },
+   {
+    "name": "sweet",
+    "strength": 0.85
+   },
+   {
+    "name": "nutty",
+    "strength": 0.6
+   },
+   {
+    "name": "powdery",
+    "strength": 0.55
+   },
+   {
+    "name": "saffron",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "White chocolate melted over saffron and orris — a gourmand that smells like patisserie money rather than candy. One of the most compliment-dense things in the Casamorati stable.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "almond": "almond",
+   "saffron": "saffron",
+   "toffee": "toffee",
+   "vanilla": "vanilla",
+   "white musk": "white-musk",
+   "cedarwood": "cedarwood",
+   "sandalwood": "sandalwood"
+  }
+ },
+ {
+  "slug": "giorgio-armani-acqua-di-gio-profumo",
+  "name": "Acqua di Giò Profumo",
+  "brand": "Giorgio Armani",
+  "year": 2015,
+  "price": 119,
+  "size": 75,
+  "conc": "Parfum",
+  "perfumer": "Alberto Morillas",
+  "top": [
+   "bergamot"
+  ],
+  "heart": [
+   "rosemary",
+   "sage",
+   "geranium"
+  ],
+  "base": [
+   "incense",
+   "patchouli"
+  ],
+  "accords": [
+   {
+    "name": "aquatic",
+    "strength": 0.8
+   },
+   {
+    "name": "aromatic",
+    "strength": 0.7
+   },
+   {
+    "name": "smoky",
+    "strength": 0.65
+   },
+   {
+    "name": "fresh",
+    "strength": 0.6
+   },
+   {
+    "name": "woody",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "Sea water meeting volcanic rock: marine freshness deepened by incense and patchouli. Discontinued, mourned, hoarded.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "bergamot": "bergamot",
+   "rosemary": "rosemary",
+   "sage": "sage",
+   "geranium": "geranium",
+   "incense": "incense",
+   "patchouli": "patchouli"
+  }
+ },
+ {
+  "slug": "versace-bright-crystal-edt",
+  "name": "Bright Crystal",
+  "brand": "Versace",
+  "year": 2006,
+  "price": 100,
+  "size": 90,
+  "conc": "EDT",
+  "perfumer": "Alberto Morillas",
+  "top": [
+   "pomegranate",
+   "yuzu",
+   "iced accord"
+  ],
+  "heart": [
+   "peony",
+   "magnolia",
+   "lotus"
+  ],
+  "base": [
+   "amber",
+   "musk",
+   "mahogany"
+  ],
+  "accords": [
+   {
+    "name": "floral",
+    "strength": 0.85
+   },
+   {
+    "name": "fruity",
+    "strength": 0.7
+   },
+   {
+    "name": "fresh",
+    "strength": 0.7
+   },
+   {
+    "name": "musky",
+    "strength": 0.5
+   },
+   {
+    "name": "sweet",
+    "strength": 0.4
+   }
+  ],
+  "blurb": "Chilled pomegranate and dewy peony in a pink crystal flute — an effortless warm-weather signature since 2006.",
+  "dupes": 0,
+  "ok": true,
+  "noteKeys": {
+   "pomegranate": "pomegranate",
+   "yuzu": "yuzu",
+   "peony": "peony",
+   "magnolia": "magnolia",
+   "lotus": "lotus",
+   "amber": "amber",
+   "musk": "musk",
+   "mahogany": "mahogany"
+  }
+ },
+ {
+  "slug": "jean-paul-gaultier-le-male-elixir",
+  "name": "Le Male Elixir",
+  "brand": "Jean Paul Gaultier",
+  "year": 2023,
+  "price": 130,
+  "size": 125,
+  "conc": "Parfum",
+  "perfumer": "Quentin Bisch",
+  "top": [
+   "lavender",
+   "mint"
+  ],
+  "heart": [
+   "vanilla",
+   "benzoin"
+  ],
+  "base": [
+   "honey",
+   "tonka bean",
+   "tobacco"
+  ],
+  "accords": [
+   {
+    "name": "sweet",
+    "strength": 0.95
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.85
+   },
+   {
+    "name": "honey",
+    "strength": 0.8
+   },
+   {
+    "name": "tobacco",
+    "strength": 0.7
+   },
+   {
+    "name": "aromatic",
+    "strength": 0.5
+   }
+  ],
+  "blurb": "Le Male poured over honeyed tobacco — a molten, high-octane parfum that turns the classic fougere into pure nightlife armor.",
+  "dupes": 2,
+  "ok": true,
+  "noteKeys": {
+   "lavender": "lavender",
+   "mint": "mint",
+   "vanilla": "vanilla",
+   "benzoin": "benzoin",
+   "honey": "honey",
+   "tonka bean": "tonka-bean",
+   "tobacco": "tobacco"
+  }
+ }
+]

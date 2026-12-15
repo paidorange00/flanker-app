@@ -2,32 +2,343 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flanker</title>
-<meta name="description" content="Flanker is a fragrance collection app for iPhone.">
-<link rel="canonical" href="https://paidorange00.github.io/flanker-app/">
-<style>
-:root{color-scheme:light dark;--ground:#f6f3ee;--ink:#1b1814;--soft:#6a6259;--rule:#dcd5ca;--gold:#8a6a2f}
-@media (prefers-color-scheme:dark){:root{--ground:#0d0b09;--ink:#ece6dc;--soft:#a2988b;--rule:#2a2520;--gold:#c9a45c}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
-main{max-width:660px;margin:0 auto;padding:56px 22px 96px}
-.brand{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-decoration:none}
-h1{font-size:34px;line-height:1.15;margin:18px 0 6px;letter-spacing:-.01em}
-h2{font-size:20px;margin:44px 0 8px;padding-top:22px;border-top:1px solid var(--rule)}
-p,ul{margin:0 0 16px}
-ul{padding-left:22px}
-li{margin-bottom:6px}
-a{color:var(--gold)}
-h1+p{color:var(--soft)}
-h1+p strong{font-weight:400}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flanker — a fragrance collection you can trust</title>
+<meta name="description" content="Flanker keeps your fragrance shelf, tells you what to wear and why, and documents 244 dupe pairings with their sources. 927 fragrances. No account, no ads, nothing collected.">
+<meta name="theme-color" content="#0c0b0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=99">
 </head>
-<body>
-<main>
-<span class="brand">Flanker</span>
-<h1>A fragrance collection app for iPhone.</h1>
-<p><a href="privacy/">Privacy Policy</a></p>
+<body class="locked">
+
+<!-- ============ SPLASH ============ -->
+<div id="splash" aria-hidden="true">
+  <div class="mark">Flanker</div>
+  <div class="bar"><s id="bar"></s></div>
+  <div class="tag">A fragrance reference</div>
+</div>
+
+<!-- ============ INTRO: the instrument ============ -->
+<div id="intro" aria-hidden="true">
+  <div class="bg"></div>
+  <div id="plate"><img id="noseImg" src="assets/intro/nose-s.webp" alt=""></div>
+  <canvas id="vapor"></canvas>
+  <div class="intro-cap"><span>Fig. 1</span><span>The instrument</span></div>
+  <button class="skip" id="skip">Skip</button>
+</div>
+
+<!-- ============ CHROME ============ -->
+<header class="chrome" id="chrome">
+  <a class="wordmark" href="#top" aria-label="Flanker, back to top">Flanker</a>
+  <nav aria-label="Sections">
+    <a href="#app">The app</a>
+    <a href="#families">Families</a>
+    <a href="#dupes">Dupes</a>
+    <a href="#pricing">Pricing</a>
+    <button type="button" class="want" id="wantOpen" aria-haspopup="dialog">Wantlist (<b id="wantN" aria-live="polite">0</b>)</button>
+    <button class="sound" id="sound" type="button" aria-pressed="false" aria-label="Ambient sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5Z"/><path class="w" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/><path class="x" d="m16 10 4 4m0-4-4 4"/></svg></button>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ============ JOURNEY: sphere, passage, wall ============ -->
+<section id="journey" aria-label="The catalogue: a sphere of bottles, a passage through them, and the shelves they settle on">
+  <div id="stage">
+    <div id="lines" aria-hidden="true"></div>
+    <div id="orb"></div>
+    <h1 id="headline"><span class="inner">Follow <em>your</em> nose.</span></h1>
+    <div class="cap" id="cap1"><p class="eyebrow">In passing</p><p class="capline"><span id="capN">1</span> <em>of 927.</em></p></div>
+    <div class="cap" id="cap2"><p class="eyebrow">The catalogue</p><p class="capline">Every bottle, <em>in its place.</em></p><p class="capsub">In the app your collection is a shelf like this one. Add a bottle and it takes the next free place.</p></div>
+    <div class="bio">
+      <b>Flanker</b>
+      <p>A fragrance collection app for people who actually know fragrance. 927 bottles catalogued, 244 dupe pairings documented, and every page tells you where its facts came from.</p>
+    </div>
+    <div class="cue"><s></s><span>Drag to turn · scroll slowly to enter</span></div>
+    <div class="rail" aria-hidden="true"><i id="railFill"></i></div>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section id="manifesto" class="paper">
+  <div class="wrap">
+    <p class="eyebrow">No. 00 — Premise</p>
+    <p class="statement reveal">Fragrance is full of confident claims and very few sources. Flanker is the <em>reference you can check</em>: what is in the bottle, what it is like, what it costs, and who said so.</p>
+    <dl class="figures reveal">
+      <div><dt data-count="927">927</dt><dd>fragrances, each page naming its source</dd></div>
+      <div><dt data-count="244">244</dt><dd>dupe pairings documented</dd></div>
+      <div><dt data-count="95">95</dt><dd>verified by two or more independent sources</dd></div>
+      <div><dt data-count="0">0</dt><dd>accounts, ads, or data collected</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ THE APP: tour ============ -->
+<section id="app" class="paper">
+  <div class="wrap tour">
+    <div class="chapters">
+
+      <article class="chapter" data-screen="today">
+        <p class="eyebrow">No. 01 — Today</p>
+        <h2>Scent of the day, <em>with a reason.</em></h2>
+        <p>Flanker picks from your own shelf and tells you why: right for the season, or simply the one you have not reached for in three weeks. Log the wear in a tap.</p>
+        <ul class="ruled">
+          <li>Chosen from what you own, never from an ad</li>
+          <li>Aware of the season and of what you wore last</li>
+          <li>No streaks. No guilt.</li>
+        </ul>
+        <figure class="inline-phone"><img src="assets/screens/today.webp" alt="Today screen: Khamrah suggested, right for winter" loading="lazy"></figure>
+      </article>
+
+      <article class="chapter" data-screen="collection">
+        <p class="eyebrow">No. 02 — Collection</p>
+        <h2>Your shelf is <em>an actual shelf.</em></h2>
+        <p>Your collection stands on lit stone ledges, four bottles to a ledge, each with its name beneath it. Add one by photographing its label or by searching the catalogue and it takes the next free place. A real place for your bottles, inside your phone.</p>
+        <ul class="ruled">
+          <li>Every bottle you own, standing where you left it</li>
+          <li>Search your own shelf by note: every vanilla you own, in one tap</li>
+          <li>A grid or a list instead, if you prefer. A wantlist beside it</li>
+          <li>Unlimited, and free forever</li>
+        </ul>
+        <figure class="inline-phone"><img src="assets/screens/collection.webp?v=7" alt="Collection screen: ten bottles standing on pale stone ledges" loading="lazy"></figure>
+      </article>
+
+      <article class="chapter" data-screen="explore">
+        <p class="eyebrow">No. 03 — Explore</p>
+        <h2>Browse the way <em>perfumery works.</em></h2>
+        <p>Nine olfactive families derived from each fragrance's own accords, each marked with a photograph of the material itself. Browse by note, by house, by perfumer.</p>
+        <ul class="ruled">
+          <li>All 927, searchable by name, brand or note</li>
+          <li>Ingredient photography, not coloured dots</li>
+        </ul>
+        <figure class="inline-phone"><img src="assets/screens/explore.webp" alt="Explore screen showing the nine scent families" loading="lazy"></figure>
+      </article>
+
+      <article class="chapter" data-screen="family">
+        <p class="eyebrow">No. 04 — Filters</p>
+        <h2>Ask a narrower <em>question.</em></h2>
+        <p>Every list filters by who it is for, strength and price, and sorts six ways. The price bands come from the catalogue's own distribution rather than round numbers.</p>
+        <figure class="inline-phone"><img src="assets/screens/family.webp" alt="The Gourmand family, 198 fragrances, with filters" loading="lazy"></figure>
+      </article>
+
+      <article class="chapter" data-screen="detail">
+        <p class="eyebrow">No. 05 — The page</p>
+        <h2>One bottle, <em>fully described.</em></h2>
+        <p>The pyramid, the accords, the perfumer and their other work, what it costs and what it is for. Most pyramids are checked against the house's own published material. The rest are labelled unverified on their own page.</p>
+        <ul class="ruled">
+          <li>Each page names the source its facts came from</li>
+          <li>Real product photography, never generated</li>
+        </ul>
+        <figure class="inline-phone"><img src="assets/screens/detail.webp" alt="Tobacco Vanille detail page" loading="lazy"></figure>
+      </article>
+
+      <article class="chapter" data-screen="dupes">
+        <p class="eyebrow">No. 06 — Dupes</p>
+        <h2>Dupes, <em>with their evidence.</em></h2>
+        <p>244 pairings. A source only counts as independent if it is not the shop selling the dupe. Pairings with two or more are called verified; the rest are labelled reported, and the app says which is which.</p>
+        <figure class="inline-phone"><img src="assets/screens/dupes.webp" alt="Dupes screen: alternatives for the bottles on your shelf" loading="lazy"></figure>
+      </article>
+
+      <article class="chapter" data-screen="comparison">
+        <p class="eyebrow">No. 07 — The comparison</p>
+        <h2>Every pairing <em>shows its work.</em></h2>
+        <p>Which notes the two bottles genuinely share, where in the wear they meet, what you save, and how confident the pairing is. When the documented match and the note lists disagree, Flanker says so.</p>
+        <figure class="inline-phone"><img src="assets/screens/comparison.webp" alt="Comparison of Baccarat Rouge 540 and Ambery Saffron: 85% match, save $276" loading="lazy"></figure>
+      </article>
+
+      <article class="chapter" data-screen="compare">
+        <p class="eyebrow">No. 08 — Compare any two</p>
+        <h2>Not only the pairs <em>somebody wrote up.</em></h2>
+        <p>927 bottles make about 429,000 pairs, and 244 are documented. Put any two side by side and see the shared materials, the shared accords, and the price between them. The figure is computed and labelled as computed.</p>
+        <figure class="inline-phone"><img src="assets/screens/compare.webp" alt="Compare screen with two bottles side by side" loading="lazy"></figure>
+      </article>
+
+      <article class="chapter" data-screen="stats">
+        <p class="eyebrow">No. 09 — Stats</p>
+        <h2>What your collection <em>says.</em></h2>
+        <p>Shelf value over time, your scent DNA, the families you lean on, the bottles you actually wear. Export any of it as a card, and your whole shelf as CSV.</p>
+        <figure class="inline-phone"><img src="assets/screens/stats.webp" alt="Stats screen: shelf value and scent DNA" loading="lazy"></figure>
+      </article>
+
+    </div>
+
+    <aside class="device" aria-hidden="true">
+      <div class="phone" id="phone"></div>
+      <div class="device-meta"><span id="deviceNo">01</span><i></i><span>09</span></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ FAMILIES: nine plates side by side ============ -->
+<section id="families" class="dark" aria-label="The nine scent families, each with its material and four bottles">
+  <div class="fx" id="fx">
+    <div class="fx-track" id="fxTrack" tabindex="0" aria-label="Nine families, side by side. Arrow keys move between them."></div>
+    <ol class="fx-index" id="fxIndex"></ol>
+  </div>
+</section>
+
+<!-- ============ PYRAMID: a bottle in front of what it is made of ============ -->
+<section id="still" class="dark">
+  <div class="wrap head">
+    <p class="eyebrow">What it is made of</p>
+    <h2>A bottle is <em>a list of materials.</em></h2>
+    <p class="lede">Top, heart and base, as the house published them. One photograph for each tier, and the caption says which material it shows.</p>
+  </div>
+  <div class="still-tabs" id="pyTabs" role="tablist" aria-label="Choose a fragrance"></div>
+  <div class="py" id="py">
+    <div class="py-panels" id="pyPanels"></div>
+    <img id="pyBottle" alt="">
+  </div>
+  <div class="still-caption wrap">
+    <div><h3 id="pyName"></h3><p id="pyMeta" class="mono"></p></div>
+    <p id="pyBlurb"></p>
+  </div>
+</section>
+
+<!-- ============ GALLERY: two rows of photographs ============ -->
+<section id="gallery" class="dark" aria-label="Photographs of fragrance">
+  <div class="gal-pin">
+    <div class="wrap gal-head">
+      <p class="eyebrow">In the wild</p>
+      <h2>What a shelf <em>looks like.</em></h2>
+    </div>
+    <div class="gal-row" id="galA"></div>
+    <div class="gal-row" id="galB"></div>
+    <p class="gal-credit mono wrap">Photographs from Unsplash, each credited to its photographer.</p>
+  </div>
+</section>
+
+<!-- ============ DUPES: the line-up ============ -->
+<section id="dupes" class="paper">
+  <div class="wrap">
+    <p class="eyebrow">The line-up</p>
+    <h2 class="big">The original, and <em>what it costs to come close.</em></h2>
+  </div>
+  <div class="lineup" id="lineup" tabindex="0" aria-label="The most copied bottles. Drag, use the arrow keys or the buttons to change bottle.">
+    <div class="lu-tag">
+      <div class="lu-no"><span>No.</span><span class="win"><span class="roll" id="luRoll"></span></span></div>
+      <p class="eyebrow" id="luBrand"></p>
+      <h3 id="luName"></h3>
+      <p class="mono" id="luMeta"></p>
+      <div class="lu-nav"><button type="button" id="luPrev" aria-label="Previous bottle">←</button><button type="button" id="luNext" aria-label="Next bottle">→</button></div>
+    </div>
+    <div class="queue" id="queue" aria-hidden="true"></div>
+    <aside class="lu-rail" id="luRail" aria-label="Documented alternatives to this bottle"></aside>
+  </div>
+  <div class="wrap">
+    <p class="fine">Prices are approximate US retail. “Verified” means two or more sources that are not the shop selling the alternative. Match figures are the documented consensus, not a promise. The heart adds to a wantlist, as it does in the app; here it only counts.</p>
+  </div>
+</section>
+
+<!-- ============ PRINCIPLES ============ -->
+<section id="principles" class="paper">
+  <div class="wrap cols">
+    <div class="reveal">
+      <p class="eyebrow">Built on facts</p>
+      <h3>Verified, or labelled.</h3>
+      <p>Some houses publish prose rather than a top, heart and base pyramid. Flanker would rather say so than invent tiers to fill the gap.</p>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Photography</p>
+      <h3>The real bottle, or none.</h3>
+      <p>Official product imagery with a source record for every image. Where there is no photograph, you see a plain mark, never the wrong bottle.</p>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Privacy</p>
+      <h3>Nothing leaves your phone.</h3>
+      <p>Photo identification runs on your device. No account, no analytics, no ads. We do not have a server to send your data to.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section id="pricing" class="paper">
+  <div class="wrap">
+    <p class="eyebrow">Free, and honest about it</p>
+    <h2 class="big">Your collection is <em>free forever.</em></h2>
+    <div class="plans free">
+      <div class="plan head">
+        <h3>Flanker</h3>
+        <p class="price"><b>$0</b></p>
+      </div>
+      <div class="plan">
+        <ul class="ruled">
+          <li>Unlimited collection and wantlist</li>
+          <li>All 927 fragrances, every family, every filter</li>
+          <li>Scent of the day</li>
+          <li>Compare any two bottles</li>
+          <li>Stats and scent DNA</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <ul class="ruled">
+          <li>Unlimited dupe comparisons</li>
+          <li>Unlimited photo identification</li>
+          <li>Recommendations, explained</li>
+          <li>Share cards for any stat</li>
+          <li>Your whole shelf as CSV</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">Nothing to buy in this version. No ads, ever.</p>
+  </div>
+</section>
+
+<!-- ============ CLOSE ============ -->
+<section id="close" class="dark">
+  <div class="shelf" id="shelf" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2>Keep the shelf.<br><em>Follow your nose.</em></h2>
+    <p class="soon"><span class="dotlive"></span>Coming to the App Store for iPhone</p>
+  </div>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Flanker</span>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:bottledmoon1@gmail.com">Contact</a>
+      <p>Flanker is an independent reference and is not affiliated with any fragrance house. Bottle photography is official product imagery used to identify the products catalogued; names and trademarks belong to their owners. Ingredient photographs are openly licensed and credited in the app. The opening photograph and the gallery are from Unsplash, each credited to its photographer.</p>
+    </div>
+  </footer>
+</section>
+
 </main>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lit" role="dialog" aria-modal="true" aria-labelledby="litName" hidden>
+  <div class="scrim" data-close></div>
+  <div class="plate">
+    <button class="close" data-close aria-label="Close">Close</button>
+    <div class="shot"><img id="litImg" alt=""></div>
+    <div class="meta">
+      <p class="eyebrow" id="litBrand"></p>
+      <h2 id="litName"></h2>
+      <p class="mono" id="litFacts"></p>
+      <p id="litBlurb"></p>
+      <div class="pyramid" id="litPyramid"></div>
+      <p class="mono" id="litDupes"></p>
+      <button type="button" class="wantbtn" id="litWant" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S3.5 15 3.5 9A4.6 4.6 0 0 1 12 6.6 4.6 4.6 0 0 1 20.5 9C20.5 15 12 20 12 20Z"/></svg><span>Add to wantlist</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<!-- ============ WANTLIST ============ -->
+<div id="wants" hidden>
+  <div class="scrim" data-wclose></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="wantsTitle">
+    <button class="close" data-wclose aria-label="Close">Close</button>
+    <h2 id="wantsTitle">Wantlist</h2>
+    <p class="mono" id="wantsMeta"></p>
+    <ul id="wantsList"></ul>
+    <p id="wantsEmpty">Nothing on it yet. Open any bottle and add it, or tap the heart beside a dupe.</p>
+    <p class="fine">Saved in this browser only.</p>
+  </div>
+</div>
+
+<script src="data.js?v=99"></script>
+<script src="app.js?v=99"></script>
+<script src="systems.js?v=99"></script>
 </body>
 </html>
